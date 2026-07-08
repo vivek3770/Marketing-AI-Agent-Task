@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+obsidian_vault/Research/*.json
+CWT Marketing Hermes Agent - intern task.pdf
+inspect_hermes.py
+extract_links.py
+download_refs.py
